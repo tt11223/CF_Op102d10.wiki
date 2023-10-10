@@ -5,7 +5,7 @@
 ### What are the two ways for spies to alter a computer’s hardware? 
 * Two ways I think spies can alter hardware are by adding an extra chip or modifying existing chips.
 
-### Explain how the hack worked. 
+### Explain how the hack worked?
 * Tiny chips were added to motherboards that enabled backdoor access during manufacturing in China.
 
 ### How were investigators able to trace the chips back to the source? 
