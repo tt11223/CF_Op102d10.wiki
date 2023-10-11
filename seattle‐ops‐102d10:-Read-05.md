@@ -1,4 +1,4 @@
-
+[Read-05](https://github.com/tt11223/CF_Op102d10/wiki/seattle%E2%80%90ops%E2%80%90102d10:-Read-05)
 
 ### Explain the terms “shell”, “terminal”, “cli”, and “command prompt”. Why are these still used today, when we have graphical interfaces?
 
