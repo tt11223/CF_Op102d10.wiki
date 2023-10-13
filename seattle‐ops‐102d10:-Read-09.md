@@ -1,4 +1,4 @@
-[Read9](
+[Read9](https://github.com/tt11223/CF_Op102d10/wiki/seattle%E2%80%90ops%E2%80%90102d10:-Read-09)
 ### What is the Command Prompt?
 
 * Command Prompt is a command line interpreter application available in most Windows operating systems. It's used to execute entered commands, automate tasks via scripts and batch files, perform advanced administrative functions, and troubleshoot certain kinds of Windows issues.
